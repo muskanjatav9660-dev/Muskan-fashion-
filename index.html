@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muskan Fashion | Style that feels like you</title>
+<meta name="description" content="Muskan Fashion — discover your next favourite look.">
+<style>
+:root{--ink:#302326;--muted:#806d70;--rose:#a94f66;--blush:#f8e9e9;--cream:#fffaf5;--gold:#b88a54}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
+header{padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #f0dfe0;background:#fffaf5;position:sticky;top:0;z-index:3}
+.brand{font-family:Georgia,serif;font-size:25px;font-weight:bold;letter-spacing:.3px}.brand span{color:var(--rose)}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:58px 6% 52px;background:linear-gradient(115deg,#f7e4e4,#fff7ef 65%,#f0d9dc);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;color:var(--rose);font-size:11px;font-weight:bold}.hero h1{font:clamp(38px,5vw,66px)/1.05 Georgia,serif;margin:15px 0}.hero p{max-width:480px;color:var(--muted);line-height:1.7}.hero-art{min-height:250px;border-radius:48% 48% 8px 8px;background:linear-gradient(140deg,#d8a4a9,#f6d8cf 55%,#b66f80);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;font:italic 30px Georgia;padding:25px;box-shadow:0 20px 45px #8d4e5c22}
+.btn{display:inline-block;background:var(--rose);color:white;padding:13px 21px;border-radius:2px;text-decoration:none;border:0;cursor:pointer;font-weight:bold}.section{padding:42px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}.section h2{font:32px Georgia,serif;margin:6px 0}.section-head p{color:var(--muted);font-size:13px}.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.card{background:white;border:1px solid #f0e4e3;overflow:hidden;box-shadow:0 8px 24px #54222b08}.photo{width:100%;height:270px;object-fit:cover;background:#f4e7e4;display:block}.no-photo{height:270px;background:linear-gradient(145deg,#f5dfdf,#f9eee3);display:grid;place-items:center;color:var(--rose);font:italic 25px Georgia}.info{padding:15px}.info h3{margin:0 0 8px;font:20px Georgia,serif}.desc{font-size:13px;color:var(--muted);line-height:1.5;min-height:38px}.price{font-weight:bold;margin:12px 0;color:var(--rose)}.buy{display:block;text-align:center;background:var(--ink);color:white;padding:11px;text-decoration:none;font-size:13px}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:45px 10px;border:1px dashed #d8b8bd}
+footer{padding:28px 5%;background:#35272b;color:#f8e9e9;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}footer a{color:#f8d4da}
+@media(max-width:850px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.photo,.no-photo{height:230px}.hero{grid-template-columns:1fr}.hero-art{min-height:180px}nav a{margin-left:10px}}
+@media(max-width:480px){header{padding:15px 4%}.brand{font-size:21px}nav a{font-size:12px;margin-left:8px}.hero{padding:42px 6%}.section{padding:30px 4%}.products{gap:10px}.photo,.no-photo{height:190px}.info{padding:11px}.info h3{font-size:17px}.buy{padding:10px 5px}}
+</style>
+</head>
+<body>
+<header><div class="brand">Muskan <span>Fashion</span></div><nav><a href="#collection">Collection</a><a href="#about">About</a><a href="admin.html">Admin</a></nav></header>
+<main>
+<section class="hero"><div><div class="eyebrow">A little luxury, every day</div><h1>Find your<br><span style="color:var(--rose)">signature style.</span></h1><p>Elegant finds, beautiful details, and styles that feel just like you. Explore our hand-picked fashion collection.</p><a class="btn" href="#collection">Explore Collection ↗</a></div><div class="hero-art">Your style.<br>Your story.</div></section>
+<section class="section" id="collection"><div class="section-head"><div><div class="eyebrow">Curated for you</div><h2>Featured Collection</h2></div><p>Fresh looks, selected with love.</p></div><div id="products" class="products"><div class="empty">Collection load ho rahi hai…</div></div></section>
+<section class="section" id="about" style="background:#f8e9e9"><div class="eyebrow">Our little corner</div><h2 style="font:32px Georgia,serif">Fashion, with a personal touch.</h2><p style="max-width:650px;line-height:1.8;color:var(--muted)">Muskan Fashion par apne pasand ke styles explore karein. Product kharidne ke liye “Shop Now” par click karein; link aapko seller ki website par le jayega.</p></section>
+</main><footer><div>© <span id="year"></span> Muskan Fashion</div><div>Made with ♥ for your style</div></footer>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+import { getFirestore, collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-analytics.js";
+const firebaseConfig={apiKey:"AIzaSyDgdaB0wJeKTHjrYfTqlhvcdloKUBfix9o",authDomain:"muskan-fashion-9000c.firebaseapp.com",projectId:"muskan-fashion-9000c",storageBucket:"muskan-fashion-9000c.firebasestorage.app",messagingSenderId:"300827962330",appId:"1:300827962330:web:e767701d1492a8adebeee3",measurementId:"G-MGVXNE56MF"};
+const app=initializeApp(firebaseConfig);const db=getFirestore(app);try{if(await isSupported())getAnalytics(app)}catch(e){console.info("Analytics unavailable",e)}
+document.getElementById('year').textContent=new Date().getFullYear();
+const root=document.getElementById('products');
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+try{const snap=await getDocs(query(collection(db,'products'),orderBy('createdAt','desc')));const items=snap.docs.map(d=>({id:d.id,...d.data()}));if(!items.length){root.innerHTML='<div class="empty">Abhi products add nahi hue hain. Jaldi hi nayi collection yahan hogi ✨</div>'}else{root.innerHTML=items.map(p=>`<article class="card">${p.imageUrl?`<img class="photo" loading="lazy" src="${esc(p.imageUrl)}" alt="${esc(p.name)}" onerror="this.outerHTML='<div class=&quot;no-photo&quot;>Muskan Fashion</div>'">`:`<div class="no-photo">Muskan Fashion</div>`}<div class="info"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.description||'A beautiful pick from our collection.')}</div>${p.price?`<div class="price">${esc(p.price)}</div>`:''}<a class="buy" href="${esc(p.affiliateUrl)}" target="_blank" rel="noopener noreferrer sponsored">SHOP NOW ↗</a></div></article>`).join('')}}catch(e){console.error(e);root.innerHTML='<div class="empty">Products load nahi ho paye. Firebase Firestore setup aur security rules check karein.</div>'}
+</script></body></html>
