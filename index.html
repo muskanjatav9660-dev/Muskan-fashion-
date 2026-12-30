@@ -1,37 +1,208 @@
 <!doctype html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Muskan Fashion | Style that feels like you</title>
-<meta name="description" content="Muskan Fashion — discover your next favourite look.">
+<meta name="theme-color" content="#f7dce7">
+<title>Muskan Fashion | Wear Your Main Character Energy</title>
+<meta name="description" content="Discover lehengas, gowns, western wear and co-ord sets at Muskan Fashion.">
 <style>
-:root{--ink:#302326;--muted:#806d70;--rose:#a94f66;--blush:#f8e9e9;--cream:#fffaf5;--gold:#b88a54}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
-header{padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #f0dfe0;background:#fffaf5;position:sticky;top:0;z-index:3}
-.brand{font-family:Georgia,serif;font-size:25px;font-weight:bold;letter-spacing:.3px}.brand span{color:var(--rose)}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:14px}
-.hero{padding:58px 6% 52px;background:linear-gradient(115deg,#f7e4e4,#fff7ef 65%,#f0d9dc);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
-.eyebrow{text-transform:uppercase;letter-spacing:3px;color:var(--rose);font-size:11px;font-weight:bold}.hero h1{font:clamp(38px,5vw,66px)/1.05 Georgia,serif;margin:15px 0}.hero p{max-width:480px;color:var(--muted);line-height:1.7}.hero-art{min-height:250px;border-radius:48% 48% 8px 8px;background:linear-gradient(140deg,#d8a4a9,#f6d8cf 55%,#b66f80);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;font:italic 30px Georgia;padding:25px;box-shadow:0 20px 45px #8d4e5c22}
-.btn{display:inline-block;background:var(--rose);color:white;padding:13px 21px;border-radius:2px;text-decoration:none;border:0;cursor:pointer;font-weight:bold}.section{padding:42px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}.section h2{font:32px Georgia,serif;margin:6px 0}.section-head p{color:var(--muted);font-size:13px}.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.card{background:white;border:1px solid #f0e4e3;overflow:hidden;box-shadow:0 8px 24px #54222b08}.photo{width:100%;height:270px;object-fit:cover;background:#f4e7e4;display:block}.no-photo{height:270px;background:linear-gradient(145deg,#f5dfdf,#f9eee3);display:grid;place-items:center;color:var(--rose);font:italic 25px Georgia}.info{padding:15px}.info h3{margin:0 0 8px;font:20px Georgia,serif}.desc{font-size:13px;color:var(--muted);line-height:1.5;min-height:38px}.price{font-weight:bold;margin:12px 0;color:var(--rose)}.buy{display:block;text-align:center;background:var(--ink);color:white;padding:11px;text-decoration:none;font-size:13px}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:45px 10px;border:1px dashed #d8b8bd}
-footer{padding:28px 5%;background:#35272b;color:#f8e9e9;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}footer a{color:#f8d4da}
-@media(max-width:850px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.photo,.no-photo{height:230px}.hero{grid-template-columns:1fr}.hero-art{min-height:180px}nav a{margin-left:10px}}
-@media(max-width:480px){header{padding:15px 4%}.brand{font-size:21px}nav a{font-size:12px;margin-left:8px}.hero{padding:42px 6%}.section{padding:30px 4%}.products{gap:10px}.photo,.no-photo{height:190px}.info{padding:11px}.info h3{font-size:17px}.buy{padding:10px 5px}}
+:root{--pink:#f6dce7;--hot:#d63384;--ink:#17131a;--cream:#fffaf7;--muted:#746b73;--line:#f0e4e9}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.topbar{background:#17131a;color:#fff;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:.12em}
+header{position:sticky;top:0;z-index:10;background:#fffaf7ee;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;padding:15px 20px;display:flex;align-items:center;gap:18px}.brand{font-weight:950;letter-spacing:-.06em;font-size:25px;text-decoration:none;white-space:nowrap}.brand span{color:var(--hot)}.navlinks{display:flex;gap:18px;margin-left:auto}.navlinks a{text-decoration:none;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--hot)}
+.hero{max-width:1200px;margin:22px auto 30px;padding:0 20px}.hero-inner{background:linear-gradient(120deg,#f6dce7,#fff1e8 58%,#eadfff);border-radius:28px;overflow:hidden;min-height:330px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative}.hero-copy{padding:clamp(28px,6vw,70px)}.eyebrow{font-size:11px;letter-spacing:.2em;font-weight:900;text-transform:uppercase;color:#9a245d}.hero h1{font-size:clamp(40px,6vw,72px);line-height:.96;letter-spacing:-.065em;margin:14px 0}.hero p{max-width:440px;color:#62545e;line-height:1.65}.cta{display:inline-flex;background:var(--ink);color:white;padding:13px 19px;border-radius:999px;text-decoration:none;font-weight:800;font-size:13px;margin-top:12px}.hero-art{min-height:300px;display:flex;align-items:center;justify-content:center;font-size:clamp(100px,18vw,190px);filter:drop-shadow(0 15px 15px #8f466333);transform:rotate(-7deg)}
+.wrap{max-width:1200px;margin:auto;padding:0 20px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:34px 0 18px}.section-head h2{font-size:clamp(25px,4vw,38px);letter-spacing:-.05em;margin:0}.section-head p{margin:7px 0 0;color:var(--muted);font-size:13px}.controls{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:10px;margin:20px 0}.search{width:100%;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 15px;font:inherit;outline:none}.search:focus{border-color:var(--hot);box-shadow:0 0 0 3px #d6338418}.sort{border:1px solid var(--line);background:#fff;border-radius:14px;padding:0 12px;font:inherit}
+.chips{display:flex;gap:8px;overflow:auto;padding:2px 0 10px;scrollbar-width:thin}.chip{border:1px solid var(--line);background:white;padding:9px 15px;border-radius:99px;white-space:nowrap;font-weight:750;font-size:12px;cursor:pointer}.chip.active,.chip:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.status{padding:18px 0;color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .2s,box-shadow .2s;min-width:0}.card:hover{transform:translateY(-4px);box-shadow:0 15px 40px #4b17310f}.photo{background:#f6eef1;aspect-ratio:3/4;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo .fallback{height:100%;display:flex;align-items:center;justify-content:center;font-size:58px;color:#c08da5}.tag{position:absolute;top:12px;left:12px;background:#fffdf8e8;padding:7px 10px;border-radius:99px;font-size:10px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}.card-body{padding:14px}.card h3{font-size:15px;margin:0 0 7px;line-height:1.3}.desc{font-size:12px;color:var(--muted);line-height:1.5;min-height:18px}.price{font-size:18px;font-weight:900;margin:11px 0}.buy{display:flex;justify-content:center;align-items:center;text-decoration:none;background:var(--hot);color:#fff;padding:12px;border-radius:12px;font-weight:850;font-size:12px}.buy:hover{background:#b91f6a}.buy.disabled{opacity:.5;pointer-events:none}.empty{border:1px dashed #e6cbd7;border-radius:18px;padding:35px;text-align:center;color:var(--muted);grid-column:1/-1}.error{background:#fff0f0;border:1px solid #ffd4d4;color:#8d2222;padding:14px;border-radius:12px;margin:14px 0}
+footer{margin-top:55px;background:#17131a;color:#fff;padding:32px 20px}.foot{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{color:#c8bbc4;font-size:12px;max-width:500px;line-height:1.6}.foot a{color:#fff}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.hero-inner{grid-template-columns:1.1fr .7fr}.hero-art{font-size:125px}}
+@media(max-width:620px){.nav{padding:12px 15px}.brand{font-size:22px}.navlinks{gap:12px}.navlinks a{font-size:11px}.navlinks a:nth-child(2){display:none}.hero{padding:0 12px;margin-top:12px}.hero-inner{grid-template-columns:1fr;min-height:0}.hero-copy{padding:28px 23px 8px}.hero h1{font-size:48px}.hero-art{min-height:100px;height:120px;font-size:100px;justify-content:flex-end;padding-right:40px}.wrap{padding:0 12px}.section-head{align-items:start;flex-direction:column;margin-top:25px}.controls{grid-template-columns:1fr 130px;gap:7px}.search,.sort{font-size:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{border-radius:15px}.card-body{padding:10px}.card h3{font-size:13px}.desc{font-size:11px}.price{font-size:16px}.buy{padding:11px 7px;font-size:11px}.tag{top:8px;left:8px;font-size:9px;padding:6px 8px}}
 </style>
 </head>
 <body>
-<header><div class="brand">Muskan <span>Fashion</span></div><nav><a href="#collection">Collection</a><a href="#about">About</a><a href="admin.html">Admin</a></nav></header>
-<main>
-<section class="hero"><div><div class="eyebrow">A little luxury, every day</div><h1>Find your<br><span style="color:var(--rose)">signature style.</span></h1><p>Elegant finds, beautiful details, and styles that feel just like you. Explore our hand-picked fashion collection.</p><a class="btn" href="#collection">Explore Collection ↗</a></div><div class="hero-art">Your style.<br>Your story.</div></section>
-<section class="section" id="collection"><div class="section-head"><div><div class="eyebrow">Curated for you</div><h2>Featured Collection</h2></div><p>Fresh looks, selected with love.</p></div><div id="products" class="products"><div class="empty">Collection load ho rahi hai…</div></div></section>
-<section class="section" id="about" style="background:#f8e9e9"><div class="eyebrow">Our little corner</div><h2 style="font:32px Georgia,serif">Fashion, with a personal touch.</h2><p style="max-width:650px;line-height:1.8;color:var(--muted)">Muskan Fashion par apne pasand ke styles explore karein. Product kharidne ke liye “Shop Now” par click karein; link aapko seller ki website par le jayega.</p></section>
-</main><footer><div>© <span id="year"></span> Muskan Fashion</div><div>Made with ♥ for your style</div></footer>
+<div class="topbar">NEW SEASON • NEW YOU — STYLE THAT FEELS LIKE YOU ✨</div>
+<header><nav class="nav">
+<a class="brand" href="#">MUSKAN<span>✦</span>FASHION</a>
+<div class="navlinks"><a href="#shop">Shop all</a><a href="#about">Our vibe</a><a href="admin.html">Admin</a></div>
+</nav></header>
+<section class="hero"><div class="hero-inner">
+<div class="hero-copy"><div class="eyebrow">Your style era starts here</div><h1>Dress like<br>the moment.</h1><p>Statement fits, dreamy details and main-character energy. Find your next favourite look at Muskan Fashion.</p><a class="cta" href="#shop">SHOP THE DROP&nbsp; ↗</a></div>
+<div class="hero-art" aria-hidden="true">👗</div>
+</div></section>
+<main id="shop" class="wrap">
+<div class="section-head"><div><h2>The style edit ✨</h2><p>Fresh finds, picked for your wardrobe.</p></div><div id="productCount" class="status" aria-live="polite">Loading collection…</div></div>
+<div class="controls"><input class="search" id="search" type="search" placeholder="Search lehenga, gown, co-ord…" aria-label="Search products"><select class="sort" id="sort" aria-label="Sort products"><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A–Z</option></select></div>
+<div class="chips" id="chips">
+<button class="chip active" data-category="All">All styles</button><button class="chip" data-category="Lehenga">Lehenga</button><button class="chip" data-category="Gown">Gowns</button><button class="chip" data-category="Western">Western</button><button class="chip" data-category="Co-ord">Co-ord sets</button><button class="chip" data-category="Saree">Sarees</button><button class="chip" data-category="Suit">Suits</button>
+</div>
+<div id="loadError" role="alert"></div><div class="grid" id="products"><div class="empty">Loading your fashion collection…</div></div>
+</main>
+<footer id="about"><div class="foot"><div><a class="brand" href="#">MUSKAN<span>✦</span>FASHION</a><p>Find the outfit that feels like you. Product prices and availability are provided by the seller. Purchases through affiliate links may earn us a commission at no extra cost to you.</p></div><div><b>Stay stylish ✨</b><p>Fashion • Confidence • Your rules</p></div></div></footer>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
-import { getFirestore, collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
-import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-analytics.js";
-const firebaseConfig={apiKey:"AIzaSyDgdaB0wJeKTHjrYfTqlhvcdloKUBfix9o",authDomain:"muskan-fashion-9000c.firebaseapp.com",projectId:"muskan-fashion-9000c",storageBucket:"muskan-fashion-9000c.firebasestorage.app",messagingSenderId:"300827962330",appId:"1:300827962330:web:e767701d1492a8adebeee3",measurementId:"G-MGVXNE56MF"};
-const app=initializeApp(firebaseConfig);const db=getFirestore(app);try{if(await isSupported())getAnalytics(app)}catch(e){console.info("Analytics unavailable",e)}
-document.getElementById('year').textContent=new Date().getFullYear();
-const root=document.getElementById('products');
-function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-try{const snap=await getDocs(query(collection(db,'products'),orderBy('createdAt','desc')));const items=snap.docs.map(d=>({id:d.id,...d.data()}));if(!items.length){root.innerHTML='<div class="empty">Abhi products add nahi hue hain. Jaldi hi nayi collection yahan hogi ✨</div>'}else{root.innerHTML=items.map(p=>`<article class="card">${p.imageUrl?`<img class="photo" loading="lazy" src="${esc(p.imageUrl)}" alt="${esc(p.name)}" onerror="this.outerHTML='<div class=&quot;no-photo&quot;>Muskan Fashion</div>'">`:`<div class="no-photo">Muskan Fashion</div>`}<div class="info"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.description||'A beautiful pick from our collection.')}</div>${p.price?`<div class="price">${esc(p.price)}</div>`:''}<a class="buy" href="${esc(p.affiliateUrl)}" target="_blank" rel="noopener noreferrer sponsored">SHOP NOW ↗</a></div></article>`).join('')}}catch(e){console.error(e);root.innerHTML='<div class="empty">Products load nahi ho paye. Firebase Firestore setup aur security rules check karein.</div>'}
-</script></body></html>
+import { getFirestore, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDgdaB0wJeKTHjrYfTqlhvcdloKUBfix9o",
+  authDomain: "muskan-fashion-9000c.firebaseapp.com",
+  projectId: "muskan-fashion-9000c",
+  storageBucket: "muskan-fashion-9000c.firebasestorage.app",
+  messagingSenderId: "300827962330",
+  appId: "1:300827962330:web:e767701d1492a8adebeee3",
+  measurementId: "G-MGVXNE56MF"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+const grid = document.getElementById("products");
+const count = document.getElementById("productCount");
+const errorBox = document.getElementById("loadError");
+const search = document.getElementById("search");
+const sort = document.getElementById("sort");
+let allProducts = [];
+let activeCategory = "All";
+
+function safeText(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function driveId(url) {
+  if (!url) return "";
+  const s = String(url).trim();
+  let m = s.match(/drive\.google\.com\/file\/d\/([^/?#]+)/i);
+  if (m) return m[1];
+  m = s.match(/[?&]id=([^&]+)/i);
+  if (m && /drive\.google\.com/i.test(s)) return decodeURIComponent(m[1]);
+  m = s.match(/drive\.google\.com\/uc\?.*id=([^&]+)/i);
+  return m ? decodeURIComponent(m[1]) : "";
+}
+function imageCandidates(raw) {
+  if (!raw || typeof raw !== "string") return [];
+  const url = raw.trim();
+  if (!/^https?:\/\//i.test(url)) return [];
+  const id = driveId(url);
+  if (id) return [
+    `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w1200`,
+    `https://drive.google.com/uc?export=view&id=${encodeURIComponent(id)}`,
+    `https://drive.google.com/uc?id=${encodeURIComponent(id)}`
+  ];
+  return [url];
+}
+function categoryOf(p) {
+  const text = `${p.category || ""} ${p.name || ""} ${p.description || ""}`.toLowerCase();
+  if (/co.?ord|coord/.test(text)) return "Co-ord";
+  if (/lehenga|lehnga|lehnga/.test(text)) return "Lehenga";
+  if (/gown|anarkali gown/.test(text)) return "Gown";
+  if (/saree|sari/.test(text)) return "Saree";
+  if (/suit|salwar|kurti|kurta/.test(text)) return "Suit";
+  if (/western|dress|top|jeans|skirt|jumpsuit/.test(text)) return "Western";
+  return p.category || "Style";
+}
+function getImage(p) {
+  return p.image || p.imageUrl || p.imageURL || p.photo || p.photoUrl || p.image_url || p.img || "";
+}
+function getPrice(p) {
+  const raw = p.price ?? p.salePrice ?? p.amount ?? "";
+  if (raw === "") return "";
+  const n = Number(String(raw).replace(/[₹,\s]/g, ""));
+  return Number.isFinite(n) ? n : String(raw);
+}
+function formatPrice(value) {
+  if (value === "" || value == null) return "Price on listing";
+  if (typeof value === "number") return new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(value);
+  return String(value).startsWith("₹") ? String(value) : `₹${value}`;
+}
+function validLink(raw) {
+  try { const u = new URL(String(raw || "")); return ["https:","http:"].includes(u.protocol) ? u.href : ""; } catch { return ""; }
+}
+function timestamp(p) {
+  const v = p.createdAt;
+  if (v?.toMillis) return v.toMillis();
+  if (typeof v === "number") return v;
+  if (typeof v === "string") { const d = Date.parse(v); return Number.isNaN(d) ? 0 : d; }
+  return 0;
+}
+function card(p) {
+  const name = p.name || p.title || "Fashion product";
+  const desc = p.description || p.details || "A look made for your next moment.";
+  const image = getImage(p);
+  const links = imageCandidates(image);
+  const affiliate = validLink(p.affiliate || p.affiliateLink || p.buyLink || p.url || "");
+  const price = formatPrice(getPrice(p));
+  const cat = categoryOf(p);
+  const imageHtml = links.length
+    ? `<img src="${safeText(links[0])}" alt="${safeText(name)}" loading="lazy" referrerpolicy="no-referrer">`
+    : `<div class="fallback" aria-label="No product image">👗</div>`;
+  return `<article class="card"><div class="photo">${imageHtml}<span class="tag">${safeText(cat)}</span></div><div class="card-body"><h3>${safeText(name)}</h3><div class="desc">${safeText(desc)}</div><div class="price">${safeText(price)}</div>${affiliate ? `<a class="buy" href="${safeText(affiliate)}" target="_blank" rel="noopener noreferrer sponsored">SHOP NOW ↗</a>` : `<span class="buy disabled">LINK COMING SOON</span>`}</div></article>`;
+}
+function showImageFallbacks() {
+  grid.querySelectorAll(".photo img").forEach(img => {
+    const p = img.dataset.candidates ? JSON.parse(img.dataset.candidates) : [];
+    let i = Number(img.dataset.try || 0);
+    img.onerror = () => {
+      i++;
+      if (i < p.length) { img.dataset.try = String(i); img.src = p[i]; }
+      else { const holder = document.createElement("div"); holder.className = "fallback"; holder.textContent = "👗"; img.replaceWith(holder); }
+    };
+    img.dataset.candidates = JSON.stringify(p);
+  });
+}
+function render() {
+  const q = search.value.trim().toLowerCase();
+  let items = allProducts.filter(p => {
+    const cat = categoryOf(p);
+    const text = `${p.name || p.title || ""} ${p.description || ""} ${cat}`.toLowerCase();
+    return (activeCategory === "All" || cat.toLowerCase() === activeCategory.toLowerCase()) && text.includes(q);
+  });
+  if (sort.value === "low") items.sort((a,b) => (Number(getPrice(a)) || 0) - (Number(getPrice(b)) || 0));
+  if (sort.value === "high") items.sort((a,b) => (Number(getPrice(b)) || 0) - (Number(getPrice(a)) || 0));
+  if (sort.value === "az") items.sort((a,b) => String(a.name || a.title || "").localeCompare(String(b.name || b.title || "")));
+  if (sort.value === "new") items.sort((a,b) => timestamp(b) - timestamp(a));
+  count.textContent = `${items.length} ${items.length === 1 ? "piece" : "pieces"}`;
+  if (!items.length) {
+    grid.innerHTML = `<div class="empty">${allProducts.length ? "No products match this search. Try another style or keyword." : "No products found yet. Add products from the Admin panel, and check that Firestore collection is named products."}</div>`;
+    return;
+  }
+  grid.innerHTML = items.map(card).join("");
+  // Attach candidate URLs after rendering to support fallback if Drive thumbnail is blocked.
+  const imgs = grid.querySelectorAll(".photo img");
+  items.forEach((p, i) => {
+    const img = imgs[i];
+    if (!img) return;
+    img.dataset.candidates = JSON.stringify(imageCandidates(getImage(p)));
+    img.dataset.try = "0";
+    img.onerror = function() {
+      const candidates = JSON.parse(this.dataset.candidates || "[]");
+      const next = Number(this.dataset.try || 0) + 1;
+      if (next < candidates.length) { this.dataset.try = String(next); this.src = candidates[next]; }
+      else { const fallback = document.createElement("div"); fallback.className = "fallback"; fallback.textContent = "👗"; this.replaceWith(fallback); }
+    };
+  });
+}
+search.addEventListener("input", render);
+sort.addEventListener("change", render);
+document.getElementById("chips").addEventListener("click", e => {
+  const btn = e.target.closest("button[data-category]");
+  if (!btn) return;
+  activeCategory = btn.dataset.category;
+  document.querySelectorAll(".chip").forEach(b => b.classList.toggle("active", b === btn));
+  render();
+});
+try {
+  // Realtime listener: newly uploaded products appear without refreshing the page.
+  onSnapshot(collection(db, "products"), snapshot => {
+    errorBox.innerHTML = "";
+    allProducts = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+    render();
+  }, err => {
+    console.error("Firestore products listener error:", err);
+    errorBox.innerHTML = `<div class="error"><b>Products load nahi ho rahe.</b><br>${safeText(err.code || err.message || "Firestore error")}<br>Firebase Console → Firestore Database → Rules में public read access और collection का नाम <b>products</b> check करें.</div>`;
+    count.textContent = "Unable to load";
+    grid.innerHTML = `<div class="empty">Firebase connection / permission issue. Check Firestore rules and browser console.</div>`;
+  });
+} catch (err) {
+  console.error(err);
+  errorBox.innerHTML = `<div class="error">Firebase setup error: ${safeText(err.message)}</div>`;
+}
+</script>
+</body></html>
